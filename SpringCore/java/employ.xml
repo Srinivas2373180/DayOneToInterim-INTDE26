@@ -1,0 +1,49 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+ 
+<beans xmlns = "http://www.springframework.org/schema/beans"
+xmlns:context = "http://www.springframework.org/schema/context"
+   xmlns:xsi = "http://www.w3.org/2001/XMLSchema-instance"
+   xsi:schemaLocation = "http://www.springframework.org/schema/beans
+   http://www.springframework.org/schema/beans/spring-beans.xsd
+   http://www.springframework.org/schema/context
+   http://www.springframework.org/schema/context/spring-context.xsd
+   ">
+ 
+
+
+ 
+<bean id="empBean"  class="com.cts.springexample.model.Employ" autowire="default">
+
+<property name="ename" value="James"/>
+<property name="address">
+<list>
+<value>Siriseri</value>
+<value>IT Park</value>
+<value>Chennai</value>
+<value>603102</value>
+</list>
+</property>
+
+<property name="job">
+<set>
+<value>Programmer</value>
+<value>HR</value>
+<value>MANAGER</value>
+<value>HR</value>
+</set>
+</property>
+
+<property name="dept">
+
+<map>
+
+<entry key="IT" value="20 Employes"></entry>
+<entry key="SALES" value="10 Employes"></entry>
+<entry key="ANALYST" value="5 Employes"></entry>
+
+</map>
+</property>
+</bean>
+
+</beans>
+ 
